@@ -1,3 +1,7 @@
+<p align="center">
+  <img src=".github/logo.svg" width="128" alt="nobudget-rates logo">
+</p>
+
 # nobudget-rates
 
 Daily exchange rates for [NoBudget](https://github.com/raigon-pawa/NoBudget), in units per US dollar.
